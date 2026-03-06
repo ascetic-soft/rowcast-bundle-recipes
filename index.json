@@ -1,0 +1,14 @@
+{
+    "recipes": {
+        "ascetic-soft/rowcast-bundle": [
+            "1.0"
+        ]
+    },
+    "branch": "main",
+    "is_contrib": true,
+    "_links": {
+        "repository": "github.com/ascetic-soft/rowcast-bundle-recipes",
+        "origin_template": "{package}:{version}@github.com/ascetic-soft/rowcast-bundle-recipes:main",
+        "recipe_template": "https://api.github.com/repos/ascetic-soft/rowcast-bundle-recipes/contents/{package_dotted}.{version}.json"
+    }
+}

@@ -1,0 +1,36 @@
+{
+    "manifests": {
+        "ascetic-soft/rowcast-bundle": {
+            "manifest": {
+                "bundles": {
+                    "AsceticSoft\\RowcastBundle\\RowcastBundle": [
+                        "all"
+                    ]
+                },
+                "copy-from-recipe": {
+                    "config/": "%CONFIG_DIR%/"
+                },
+                "env": {
+                    "DATABASE_DSN": "mysql:host=127.0.0.1;port=3306;dbname=app;charset=utf8mb4",
+                    "DATABASE_USER": "root",
+                    "DATABASE_PASSWORD": ""
+                }
+            },
+            "files": {
+                "config/packages/rowcast.yaml": {
+                    "contents": [
+                        "rowcast:",
+                        "    connection:",
+                        "        dsn: '%env(DATABASE_DSN)%'",
+                        "        username: '%env(DATABASE_USER)%'",
+                        "        password: '%env(DATABASE_PASSWORD)%'",
+                        "        nest_transactions: true",
+                        ""
+                    ],
+                    "executable": false
+                }
+            },
+            "ref": "5a8d10b08fdddc987d26fd54180fe7a9d6efb267"
+        }
+    }
+}
